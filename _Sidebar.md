@@ -1,0 +1,5 @@
+- [Linting](Linting)
+- [Formatting](Formatting)
+    - [Manual Formatting](Manual-Formatting)
+    - [Format on save](Format-On-Save)
+- [Autocompletions](Autocompletions)
