@@ -1,5 +1,0 @@
-Linting
-Formatting
-Autocompletions
-Documentation hover
-Code Actions
